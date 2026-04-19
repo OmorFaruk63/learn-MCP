@@ -1,0 +1,24 @@
+{
+  "name": "learn-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small hands-on workspace for learning Model Context Protocol (MCP).",
+  "scripts": {
+    "dev:server": "tsx src/server.ts",
+    "dev:client": "tsx src/client.ts",
+    "build": "tsc --project tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "4.1.1",
+    "@modelcontextprotocol/client": "2.0.0-alpha.2",
+    "@modelcontextprotocol/server": "2.0.0-alpha.2",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "24.9.1",
+    "tsx": "4.21.0",
+    "typescript": "6.0.3"
+  }
+}
